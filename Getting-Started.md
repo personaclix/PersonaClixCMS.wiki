@@ -68,6 +68,10 @@ Copy and paste this code exactly into that file and save it.
 		
 	</IfModule>
 
+## Setting Up The Database
+
+Create a table called `pages` with at least these fields: `int() id` (auto increment), `varchar() title`, `text content`, and `varchar() URI`.
+
 ## All Done
 
 And that is about all you need to get started. Please keep checking back to this page whenever you download the files to ensure you are up to speed with the latest.
