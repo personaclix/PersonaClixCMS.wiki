@@ -27,6 +27,16 @@ Should you wish to use a different name, declare a `protected static` variable c
 
 That's your Model created.
 
+## Database Connection
+
+In order for the Model to connect to the database, you need to set a `static $database` variable to an instance of the Engine's Database class.
+
+	// You should have this line somewhere above in the file.
+	// $database = new Database( $host, $user, $pass, $name );
+	
+	// Pass it to the Modal - Do This For Every Model Class
+	User::$database = $database;
+
 ## Retrieving All Models from Database
 
 Inside your public `index.php` file, access the Model's static `all()` method to get an array of Models.
